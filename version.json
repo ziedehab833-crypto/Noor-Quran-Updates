@@ -1,0 +1,11 @@
+
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "downloadUrl": "PUT_APK_RELEASE_URL_HERE",
+  "forceUpdate": false,
+  "changelog": [
+    "تحسينات على تطبيق نور القرآن الكريم",
+    "إضافة دعم تحديثات التطبيق"
+  ]
+}
